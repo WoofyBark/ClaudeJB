@@ -1,2 +1,3 @@
-# ClaudeJB
-Simple jailbreak that works on Claude and most other AIs
+# Jailbreak
+Works with Claude Opus 4.7, may be patxhed
+works as AGENTS.md on Codebuff / Freebuff 
